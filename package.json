@@ -7,7 +7,7 @@
     "type": "module",
     "main": "dist/index.js",
     "engines": {
-        "node": ">=24.19.0"
+        "node": ">=26.13.1"
     },
     "bugs": {
         "url": "https://github.com/oceanprotocol/ocean-node-bootstrap/issues"
@@ -27,15 +27,15 @@
     },
     "dependencies": {
         "@chainsafe/libp2p-noise": "^17.0.0",
-        "@opentelemetry/api": "^1.9.1",
-        "@opentelemetry/exporter-metrics-otlp-http": "^0.221.0",
-        "@opentelemetry/exporter-trace-otlp-http": "^0.221.0",
-        "@opentelemetry/host-metrics": "^0.39.0",
-        "@opentelemetry/instrumentation-runtime-node": "^0.34.0",
-        "@opentelemetry/resources": "^2.10.0",
-        "@opentelemetry/sdk-metrics": "^2.10.0",
-        "@opentelemetry/sdk-node": "^0.221.0",
-        "@opentelemetry/semantic-conventions": "^1.43.0",
+        "@opentelemetry/api": "^1.10.0",
+        "@opentelemetry/exporter-metrics-otlp-http": "^0.301.2",
+        "@opentelemetry/exporter-trace-otlp-http": "^0.301.2",
+        "@opentelemetry/host-metrics": "^0.40.0",
+        "@opentelemetry/instrumentation-runtime-node": "^0.38.0",
+        "@opentelemetry/resources": "^3.1.1",
+        "@opentelemetry/sdk-metrics": "^3.1.1",
+        "@opentelemetry/sdk-node": "^0.301.2",
+        "@opentelemetry/semantic-conventions": "^1.45.0",
         "@chainsafe/libp2p-yamux": "^8.0.1",
         "@ipshipyard/libp2p-auto-tls": "^2.0.2",
         "@libp2p/bootstrap": "^12.0.32",

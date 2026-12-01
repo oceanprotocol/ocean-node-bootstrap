@@ -62,10 +62,12 @@ export async function initTelemetry(
     sdk = new NodeSDK({
       resource,
       traceExporter: new OTLPTraceExporter(),
-      metricReader: new PeriodicExportingMetricReader({
-        exporter: new OTLPMetricExporter(),
-        exportIntervalMillis: config.exportIntervalMs
-      }),
+      metricReaders: [
+        new PeriodicExportingMetricReader({
+          exporter: new OTLPMetricExporter(),
+          exportIntervalMillis: config.exportIntervalMs
+        })
+      ],
       instrumentations: [new RuntimeNodeInstrumentation()]
     })
 
