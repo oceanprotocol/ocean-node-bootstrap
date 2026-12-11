@@ -57,7 +57,7 @@
         "datastore-level": "^13.0.1",
         "interface-datastore": "^10.0.1",
         "ipaddr.js": "^2.5.0",
-        "libp2p": "^3.3.11"
+        "libp2p": "^3.5.2"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
