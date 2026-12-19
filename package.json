@@ -50,7 +50,7 @@
         "@libp2p/peer-id": "^6.0.15",
         "@libp2p/ping": "^3.1.18",
         "@libp2p/tcp": "^11.0.28",
-        "@libp2p/tls": "^3.1.10",
+        "@libp2p/tls": "^3.1.17",
         "@libp2p/websockets": "^10.1.21",
         "@multiformats/multiaddr": "^13.0.3",
         "amqplib": "^2.2.0",
